@@ -1,0 +1,14 @@
+{
+  "name": "vyaparix-mobile-erp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vyaparix Multi-Shop Wholesale & Retail Mobile Parts + Repairing ERP (Backend + Web + Mobile)",
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "lint:web": "npm --prefix web run lint",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend start",
+    "init:db": "npm --prefix backend run init-db"
+  }
+}
